@@ -7,7 +7,7 @@ Note: no preceding $ sign when injecting flaresAPI into controller
 
 ## Factorying
 
-    flaresAPI('_defined-api-name_')
+    flaresAPI( defined-api-name )
 
 where _defined-api-name_ is [ 'member' | 'activity' | 'refData' ]   
 

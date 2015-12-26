@@ -1,5 +1,3 @@
-# FlaresAPI Reference / sample requests
-  
 ## Injecting
 
     var flaresApp = angular.module('someModule', ['flaresBase']);

@@ -42,7 +42,7 @@ To miscellaneously add URL path components, feed it an array of the path parts:
 
 Generally getting just the page is useless, and we need to add some hash frags for AngularJS to parse as the ngRoute. Feed it an array of hash frag parts:
 
-    flb.retrieve().addFragment(['20611206', 'view', 'details']);  // would return 'http://flares.206acu.org.au/member#!20611206/view/details'
+    flb.retrieve().addFragment(['20611206', 'view', 'details']).getLink();  // would return 'http://flares.206acu.org.au/member#!20611206/view/details'
 
 You can use any shortcut methods that were defined as part of the factory init. For example, _member_ has a specially defined method for getting the search page:
 

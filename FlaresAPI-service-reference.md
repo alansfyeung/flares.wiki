@@ -13,13 +13,14 @@ where _defined-api-name_ is [ 'member' | 'activity' | 'refData' ]
 `flaresAPI('activity').get([_*fragments_]).then(function(response){ ... }, ... ) `
 
 Operations are:  
+
     FlaresAPI.prototype.getAll = function(params){      // don't expect ID
         return $http.get(this._buildEndpoint(), params);
     };
     FlaresAPI.prototype.get = function(parts, params){
         return $http.get(this._buildEndpoint(parts), params);
     };
-    FlaresAPI.prototype.post = function(parts, data, params){      // don't expect ID
+    FlaresAPI.prototype.post = function(data, params){      // don't expect ID
         return $http.post(this._buildEndpoint(parts), data, params);
     };
     FlaresAPI.prototype.put = function(parts, data, params){
@@ -46,5 +47,5 @@ e.g. The following defines 3 sub-resources for member:
 A sub-resource is accessed like this:  
 `flaresAPI('member').postingFor($scope.member.regt_num).post({context: $scope.dischargeContext}).then( ... )`
 
-The fluent method name is _subresource_For( resourceId )
+The fluent method name is the subresource name plus the word 'For', e.g. `postingFor( resourceId )`
 
